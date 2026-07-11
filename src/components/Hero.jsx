@@ -9,8 +9,9 @@ export default function Hero() {
           <h1>Making software <em>explain itself.</em></h1>
           <p className="lead">
             Tag the function that runs a control — <code>process_refund()</code>,{' '}
-            <code>consent_check()</code> — and CTRLgraph traces every dependency behind it into a
-            plain-English explanation your auditors can read. It stays current as the code changes.
+            <code>consent_check()</code> — and CTRLgraph traces every dependency behind it into
+            plain english explanation your auditors, regulators, or other business users can understand. Staying
+            current as the code changes.
           </p>
           <div className="hero-ctas">
             <a href="#contact" className="btn btn-primary">Request a walkthrough</a>

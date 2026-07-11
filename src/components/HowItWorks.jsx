@@ -11,7 +11,7 @@ const STEPS = [
   },
   {
     num: '03',
-    title: 'Get a plain-English explanation',
+    title: 'Get a plain english explanation',
     body: 'Each control comes with a narrative your compliance team, auditor, or regulator can actually read — mapped to the frameworks you already report against.',
   },
 ]
