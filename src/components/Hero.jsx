@@ -6,7 +6,7 @@ export default function Hero() {
       <div className="wrap hero-grid">
         <div>
           <p className="eyebrow">Auditability &amp; governance for software companies</p>
-          <h1>Making software <em>explain itself.</em></h1>
+          <h1>Making software <em>audit and explain itself.</em></h1>
           <p className="lead">
             Tag the function that runs a control — <code>process_refund()</code>,{' '}
             <code>consent_check()</code> — and CTRLgraph traces every dependency behind it into
